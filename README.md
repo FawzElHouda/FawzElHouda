@@ -4,7 +4,7 @@ Welcome to my GitHub profile! 👀
 
 - 🎓 I'm interested in software engineering, and I'm currently learning computer science.
 - 🔍 Always eager to explore new technologies and learn the latest trends in software development.
-- 📫 You can reach me at fawzelhouda02@gmail.com . I'm always open to new opportunities and connections.
+- 📫 You can reach me at fawzelhouda.ghalba@polytechnicien.tn . I'm always open to new opportunities and connections.
 
 ## About Me
 I am a motivated and ambitious software engineering student who is constantly seeking opportunities to enhance my skills and expand my knowledge.
